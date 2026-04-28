@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan Rizky & Sakira</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Georgia', serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #faf6f2;
+      color: #3a1f1f;
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #5c0014, #800020, #d4af37);
+      color: white;
+      text-align: center;
+      padding: 110px 20px;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    section {
+      max-width: 950px;
+      margin: auto;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      border: 2px solid #d4af37;
+      border-radius: 24px;
+      padding: 35px;
+      margin-top: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #800020;
+      margin-bottom: 15px;
+      font-size: 2rem;
+    }
+
+    .names {
+      font-size: 2rem;
+      color: #6b0f1a;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 28px;
+      background: #800020;
+      color: white;
+      text-decoration: none;
+      border-radius: 40px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #5c0014;
+      transform: scale(1.03);
+    }
+
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .time-box {
+      background: #800020;
+      color: white;
+      padding: 20px;
+      border-radius: 18px;
+      min-width: 100px;
+    }
+
+    .time-box h3 {
+      font-size: 2rem;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 14px;
+      margin-top: 12px;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      font-size: 1rem;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    footer {
+      background: #6b0f1a;
+      color: white;
+      text-align: center;
+      padding: 35px;
+      margin-top: 40px;
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .fade-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <p>The Wedding Of</p>
+  <h1>Rizky & Sakira</h1>
+  <p>06 Juni 2026</p>
+</header>
+
+<section class="fade-up">
+  <h2>Assalamu’alaikum Wr. Wb.</h2>
+  <div class="card">
+    <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dalam acara pernikahan kami.</p>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>QS. Ar-Rum Ayat 21</h2>
+  <div class="card">
+    <p>
+      “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”
+    </p>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Mempelai</h2>
+  <div class="card">
+    <div class="names">Rizky</div>
+    <p>Anak terakhir dari</p>
+    <p>Bapak Rozak & Ibu Yeni</p>
+
+    <br><br>
+    <div class="names">&</div>
+    <br>
+
+    <div class="names">Sakira</div>
+    <p>Anak pertama dari</p>
+    <p>Bapak Yuandri & Ibu Fithri</p>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Countdown Menuju Akad</h2>
+  <div class="card">
+    <div id="countdown" class="countdown">
+      <div class="time-box"><h3 id="days">0</h3><p>Hari</p></div>
+      <div class="time-box"><h3 id="hours">0</h3><p>Jam</p></div>
+      <div class="time-box"><h3 id="minutes">0</h3><p>Menit</p></div>
+      <div class="time-box"><h3 id="seconds">0</h3><p>Detik</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Akad Nikah</h2>
+  <div class="card">
+    <p><strong>Tanggal:</strong><br>06 Juni 2026</p>
+    <p><strong>Waktu:</strong><br>08:00 WIB</p>
+    <p><strong>Tempat:</strong><br>Masjid Daaruth Thayyibah, Tangerang</p>
+    <br>
+    <p>WM5J+78M, Jatimulya, Kec. Kosambi,<br>Kabupaten Tangerang, Banten 15211</p>
+    <a href="#" class="btn">Lihat Maps</a>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Wedding Gift</h2>
+  <div class="card">
+    <p>Bagi yang ingin memberikan tanda kasih, dapat melalui rekening berikut:</p>
+    <br>
+    <p><strong>Bank Mandiri</strong></p>
+    <p>09862716837194</p>
+    <p>a.n. Sakira</p>
+  </div>
+</section>
+
+<section class="fade-up">
+  <h2>Ucapan & Doa</h2>
+  <div class="card">
+    <p>Berikan doa terbaik untuk kedua mempelai</p>
+    <input type="text" placeholder="Nama Anda">
+    <textarea placeholder="Tulis ucapan dan doa..."></textarea>
+    <a href="#" class="btn">Kirim Ucapan</a>
+  </div>
+</section>
+
+<footer>
+  <p>Terima kasih atas doa dan kehadirannya ✨</p>
+</footer>
+
+<script>
+  const targetDate = new Date("June 06, 2026 08:00:00").getTime();
+
+  setInterval(() => {
+    const now = new Date().getTime();
+    const distance = targetDate - now;
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+    document.getElementById("seconds").innerText = seconds;
+  }, 1000);
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
